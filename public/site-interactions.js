@@ -54,6 +54,17 @@
   document.addEventListener("click", (event) => {
     const target = event.target;
     if (!(target instanceof Element)) return;
+    const newsMore = target.closest("[data-news-more]");
+    if (newsMore instanceof HTMLButtonElement) {
+      const panelId = newsMore.getAttribute("aria-controls");
+      const grid = panelId ? document.getElementById(panelId) : null;
+      if (grid) {
+        const expanded = grid.classList.toggle("is-expanded");
+        newsMore.setAttribute("aria-expanded", String(expanded));
+        newsMore.textContent = expanded ? "Show fewer news" : "View more news";
+      }
+      return;
+    }
     const draftButton = target.closest(".contact-form button[data-prepare-draft]");
     if (draftButton instanceof HTMLButtonElement) {
       const form = draftButton.closest("form.contact-form");

@@ -48,6 +48,24 @@
     "description": "Follow the NEPS programme's latest research updates, engagement activities and implementation learning across Ghana, Sierra Leone and Tanzania."
   },
   {
+    "path": "/news/community-leaders-training/",
+    "content": "news/community-leaders-training.html",
+    "title": "NEPS Engages Community Leaders and Young People in Mental Health Training | NEPS",
+    "description": "The NEPS Project began a community-based training programme to strengthen awareness of youth mental health among community leaders and young people."
+  },
+  {
+    "path": "/news/community-training-concludes/",
+    "content": "news/community-training-concludes.html",
+    "title": "NEPS Concludes Community Training with a Call for Greater Community Involvement in Youth Mental Health | NEPS",
+    "description": "The NEPS Project concluded a three-day pilot community training programme to strengthen understanding of youth mental health and encourage community-based support."
+  },
+  {
+    "path": "/news/teachers-training-concludes/",
+    "content": "news/teachers-training-concludes.html",
+    "title": "NEPS Concludes Teacher Training to Strengthen Support for Students’ Mental Health | NEPS",
+    "description": "The NEPS Project concluded a three-day pilot teacher training programme to help educators recognise possible signs of distress and respond appropriately."
+  },
+  {
     "path": "/news/teachers-pilot-training/",
     "content": "news/teachers-pilot-training.html",
     "title": "NEPS Engages Teachers in Pilot Training to Strengthen School-Based Youth Mental Health Support | NEPS",

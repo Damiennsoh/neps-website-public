@@ -94,6 +94,25 @@
   margin-top: auto;
 }
 
+/*
+ * Homepage news list keeps the six latest cards visible. Older stories stay in
+ * the markup but are hidden until the "View more news" control reveals them;
+ * the full archive remains available at /news/.
+ */
+.news-grid .news-card--extra {
+  display: none;
+}
+
+.news-grid.is-expanded .news-card--extra {
+  display: flex;
+}
+
+.news-more {
+  display: flex;
+  justify-content: center;
+  margin-top: 32px;
+}
+
 /* Long-form article imagery remains within the readable article column. */
 .article-body > .article-figure {
   margin: 0 0 35px;
